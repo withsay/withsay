@@ -33,5 +33,3 @@
   </a>
 </p>
 
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=withsay&show_icons=true&locale=TR&theme=dark" alt="withsay" /></p>
