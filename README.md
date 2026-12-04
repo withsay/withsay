@@ -19,9 +19,6 @@
   <a href="https://developer.android.com/studio" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="androidstudio" width="40" height="40"/>
   </a>
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-  </a>
   <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/>
   </a>
@@ -38,9 +35,3 @@
 
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=withsay&show_icons=true&locale=TR&theme=dark" alt="withsay" /></p>
-
-<p> My other github account </p>
-
-<a href="https://github.com/umutbaris00">
-  <img src="https://avatars.githubusercontent.com/u/148716458?v=4" alt="Other GitHub Profile" width="200" height="200" style="border-radius: 50%; object-fit: cover;">
-</a>
